@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Team — Nutritionist</title>
+  <meta name="description" content="Meet our team of experts at Nutritionist." />
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header" role="banner">
+    <div class="topbar">
+      <div class="container topbar-inner">
+        <p class="promo">Join Our Personalized Nutrition Demo For Free</p>
+        <nav aria-label="top utility" class="top-links"></nav>
+      </div>
+    </div>
+
+    <div class="container header-inner">
+      <div class="brand">
+        <img src="images/logo.svg" alt="" class="logo" width="36" height="36" />
+        <a href="index.html" class="brand-name">Nutritionist</a>
+      </div>
+
+      <nav class="main-nav" role="navigation" aria-label="Main Navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="#">About</a></li>
+          <li class="is-active"><a href="team.html" aria-current="page">Team</a></li>
+          <li><a href="#process">Process</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#blog">Blog</a></li>
+        </ul>
+      </nav>
+
+      <div class="cta">
+        <a class="btn btn-cta" href="contact.html">Contact Us</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="site-main" role="main">
+    <!-- Intro -->
+    <section class="team-intro" aria-labelledby="team-intro-title">
+      <div class="container">
+        <div class="intro-card">
+          <div class="intro-badge" aria-hidden="true">✤</div>
+          <img src="images/intro-banner-1200.jpg"
+               srcset="images/intro-banner-600.jpg 600w, images/intro-banner-1200.jpg 1200w"
+               sizes="(max-width: 900px) 100vw, 70vw"
+               alt="Team banner">
+          <h1 id="team-intro-title">Meet Our Team of Experts</h1>
+          <p class="intro-copy">
+            Our team is composed of highly skilled professionals passionate about helping you meet your health goals.
+          </p>
+
+          <div class="tabs" role="tablist" aria-label="Team categories">
+            <button class="tab is-selected" role="tab" aria-selected="true">Management Team</button>
+            <button class="tab" role="tab" aria-selected="false">Nutritionists & Dietitians</button>
+            <button class="tab" role="tab" aria-selected="false">Customer Support</button>
+            <button class="tab" role="tab" aria-selected="false">Marketing</button>
+            <button class="tab" role="tab" aria-selected="false">Technology</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Team grid -->
+    <section class="team-grid" aria-labelledby="team-grid-title">
+      <h2 id="team-grid-title" class="visually-hidden">Team members</h2>
+      <div class="container cards">
+        <article class="member-card" itemscope itemtype="https://schema.org/Person">
+          <a href="#" class="member-photo" aria-label="Sarah Mitchell">
+            <img
+              src="images/member-1-800.jpg"
+              srcset="images/member-1-400.jpg 400w, images/member-1-800.jpg 800w"
+              sizes="(max-width: 900px) 100vw, 25vw"
+              alt="Portrait of Sarah Mitchell"
+              itemprop="image">
+          </a>
+        <div class="member-meta">
+            <h3 itemprop="name">Sarah Mitchell</h3>
+            <p class="role" itemprop="jobTitle">Founder & CEO</p>
+          </div>
+        </article>
+
+        <article class="member-card" itemscope itemtype="https://schema.org/Person">
+          <a href="#" class="member-photo" aria-label="Emily Thompson">
+            <img
+              src="images/member-2-800.jpg"
+              srcset="images/member-2-400.jpg 400w, images/member-2-800.jpg 800w"
+              sizes="(max-width: 900px) 100vw, 25vw"
+              alt="Portrait of Emily Thompson"
+              itemprop="image">
+          </a>
+          <div class="member-meta">
+            <h3 itemprop="name">Emily Thompson</h3>
+            <p class="role" itemprop="jobTitle">Chief Operating Officer</p>
+          </div>
+        </article>
+
+        <article class="member-card" itemscope itemtype="https://schema.org/Person">
+          <a href="#" class="member-photo" aria-label="John Davis">
+            <img
+              src="images/member-3-800.jpg"
+              srcset="images/member-3-400.jpg 400w, images/member-3-800.jpg 800w"
+              sizes="(max-width: 900px) 100vw, 25vw"
+              alt="Portrait of John Davis"
+              itemprop="image">
+          </a>
+          <div class="member-meta">
+            <h3 itemprop="name">John Davis</h3>
+            <p class="role" itemprop="jobTitle">Chief Financial Officer</p>
+          </div>
+        </article>
+
+        <article class="member-card" itemscope itemtype="https://schema.org/Person">
+          <a href="#" class="member-photo" aria-label="Rachel Adams">
+            <img
+              src="images/member-4-800.jpg"
+              srcset="images/member-4-400.jpg 400w, images/member-4-800.jpg 800w"
+              sizes="(max-width: 900px) 100vw, 25vw"
+              alt="Portrait of Rachel Adams"
+              itemprop="image">
+          </a>
+          <div class="member-meta">
+            <h3 itemprop="name">Rachel Adams</h3>
+            <p class="role" itemprop="jobTitle">Chief Marketing Officer</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Join panel -->
+    <section class="join-panel" aria-labelledby="join-title">
+      <div class="container">
+        <div class="join-card">
+          <div class="join-copy">
+            <h2 id="join-title">Join Our Team</h2>
+            <p>
+              We’re always on the lookout for talented people who want to make a difference in health and wellness.
+            </p>
+          </div>
+          <div class="join-action">
+            <a class="btn join-btn" href="#">Apply Now</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="images/icons/logo.svg" alt="" class="logo" width="36" height="36">
+        <p>Nutritionist</p>
+      </div>
+      <nav class="footer-nav" aria-label="Footer Navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a aria-current="page" href="team.html">Team</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li class="gototop"><a href="#top">Go To Top ↑</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        <p>© 2025 Nutritionist. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
